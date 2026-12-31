@@ -1,0 +1,1519 @@
+{
+ "base_commit": "ea42db8edf515271de06a1a4ab17305072ec801f",
+ "configs": {
+  "eager-model": {
+   "config": {
+    "abstain_detector": "v1",
+    "abstain_retry": true,
+    "answer_prompt": "v3b",
+    "answer_selector_hints": "show",
+    "baseline_question_date": "on",
+    "cap_usd": 1000,
+    "cases_per_category": 1,
+    "ingest_policy": "eager",
+    "ingest_workers": 1,
+    "lazy_observed_order": "lazy-list-v1",
+    "max_inflight": 16,
+    "max_retries": 6,
+    "max_state_chars": 48000,
+    "preference_trigger": "v2",
+    "require_independent_judge": false,
+    "retrieval": "model",
+    "seed": 20261006,
+    "session_ranker": "bm25-v1",
+    "store_context": false,
+    "use_prefilter": true,
+    "use_snippet_fallback": true,
+    "workers": 1
+   },
+   "prompt_hash": "29a1ad89382ec1f8",
+   "rows": [
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-abs_abs",
+     "category": "abstention",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000132,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=False, multi=False",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-ku",
+     "category": "knowledge-update",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000132,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=False, multi=False",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-ms",
+     "category": "multi-session",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 100,
+      "output_tokens": 20
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000146,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=False, multi=True",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-fb",
+     "category": "single-session-preference",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000132,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=False, multi=False",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-ssu",
+     "category": "single-session-user",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000132,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=False, multi=False",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-tr",
+     "category": "temporal-reasoning",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000132,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=True, multi=False",
+     "stored_facts": 1
+    }
+   ],
+   "summary": {
+    "answer_time_fact_selection_input_tokens": 60,
+    "answer_time_input_reduction_pct": 0.0,
+    "answer_time_total_reduction_pct": -100.0,
+    "baseline_accuracy": 1.0,
+    "baseline_input_tokens": 60,
+    "by_category": {
+     "abstention": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "knowledge-update": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "multi-session": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "single-session-preference": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "single-session-user": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "temporal-reasoning": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     }
+    },
+    "one_time_ingestion_input_tokens": 250,
+    "reported_cost_usd": 0.0008060000000000001,
+    "retry_count_429": 0,
+    "semantic_accuracy": 1.0,
+    "semantic_answer_input_tokens": 60
+   }
+  },
+  "lazy-fallback": {
+   "config": {
+    "abstain_detector": "v1",
+    "abstain_retry": true,
+    "answer_prompt": "v3b",
+    "answer_selector_hints": "show",
+    "baseline_question_date": "on",
+    "cap_usd": 1000,
+    "cases_per_category": 1,
+    "ingest_policy": "lazy",
+    "ingest_workers": 1,
+    "lazy_observed_order": "lazy-list-v1",
+    "max_inflight": 16,
+    "max_retries": 6,
+    "max_state_chars": 48000,
+    "preference_trigger": "v2",
+    "require_independent_judge": false,
+    "retrieval": "model",
+    "seed": 20261006,
+    "session_ranker": "bm25-v1",
+    "store_context": false,
+    "use_prefilter": true,
+    "use_snippet_fallback": true,
+    "workers": 1
+   },
+   "prompt_hash": "29a1ad89382ec1f8",
+   "rows": [
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-abs_abs",
+     "category": "abstention",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [
+      "g-abs_abs-s0",
+      "g-abs_abs-s1",
+      "g-abs_abs-s2"
+     ],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000132,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=False, multi=False",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-ku",
+     "category": "knowledge-update",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [
+      "g-ku-s0",
+      "g-ku-s1",
+      "g-ku-s2"
+     ],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000132,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=False, multi=False",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-ms",
+     "category": "multi-session",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 80,
+      "output_tokens": 16
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [
+      "g-ms-s2",
+      "g-ms-s3",
+      "g-ms-s4",
+      "g-ms-s5",
+      "g-ms-s6",
+      "g-ms-s7",
+      "g-ms-s8",
+      "g-ms-s9"
+     ],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000142,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=False, multi=True",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-fb",
+     "category": "single-session-preference",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [
+      "g-fb-s0",
+      "g-fb-s1",
+      "g-fb-s2"
+     ],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000132,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=False, multi=False",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-ssu",
+     "category": "single-session-user",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [
+      "g-ssu-s0",
+      "g-ssu-s1",
+      "g-ssu-s2"
+     ],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000132,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=False, multi=False",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-tr",
+     "category": "temporal-reasoning",
+     "fact_selection": {
+      "input_tokens": 10,
+      "output_tokens": 2
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [
+      "g-tr-s0",
+      "g-tr-s1",
+      "g-tr-s2"
+     ],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 1,
+     "prefilter_top_score": 0.5754,
+     "reported_cost_usd": 0.000132,
+     "retry_count_429": 0,
+     "selected_fact_ids": [
+      1
+     ],
+     "selector_missing": [],
+     "selector_premise": "supported",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": true,
+     "snippet_fallback_reason": "premise=supported, prefilter_fallback=False, score=0.58, temporal=True, multi=False",
+     "stored_facts": 1
+    }
+   ],
+   "summary": {
+    "answer_time_fact_selection_input_tokens": 60,
+    "answer_time_input_reduction_pct": 0.0,
+    "answer_time_total_reduction_pct": -100.0,
+    "baseline_accuracy": 1.0,
+    "baseline_input_tokens": 60,
+    "by_category": {
+     "abstention": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "knowledge-update": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "multi-session": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "single-session-preference": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "single-session-user": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "temporal-reasoning": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     }
+    },
+    "one_time_ingestion_input_tokens": 230,
+    "reported_cost_usd": 0.0008020000000000001,
+    "retry_count_429": 0,
+    "semantic_accuracy": 1.0,
+    "semantic_answer_input_tokens": 60
+   }
+  },
+  "lexical": {
+   "config": {
+    "abstain_detector": "v1",
+    "abstain_retry": true,
+    "answer_prompt": "v3b",
+    "answer_selector_hints": "show",
+    "baseline_question_date": "on",
+    "cap_usd": 1000,
+    "cases_per_category": 1,
+    "ingest_policy": "eager",
+    "ingest_workers": 1,
+    "lazy_observed_order": "lazy-list-v1",
+    "max_inflight": 16,
+    "max_retries": 6,
+    "max_state_chars": 48000,
+    "preference_trigger": "v2",
+    "require_independent_judge": false,
+    "retrieval": "lexical",
+    "seed": 20261006,
+    "session_ranker": "bm25-v1",
+    "store_context": false,
+    "use_prefilter": true,
+    "use_snippet_fallback": true,
+    "workers": 1
+   },
+   "prompt_hash": "29a1ad89382ec1f8",
+   "rows": [
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-abs_abs",
+     "category": "abstention",
+     "fact_selection": {
+      "input_tokens": 0,
+      "output_tokens": 0
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 0,
+     "prefilter_top_score": 0.0,
+     "reported_cost_usd": 0.00013000000000000002,
+     "retry_count_429": 0,
+     "selected_fact_ids": [],
+     "selector_missing": [],
+     "selector_premise": "unknown",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": false,
+     "snippet_fallback_reason": "",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-ku",
+     "category": "knowledge-update",
+     "fact_selection": {
+      "input_tokens": 0,
+      "output_tokens": 0
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 0,
+     "prefilter_top_score": 0.0,
+     "reported_cost_usd": 0.00013000000000000002,
+     "retry_count_429": 0,
+     "selected_fact_ids": [],
+     "selector_missing": [],
+     "selector_premise": "unknown",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": false,
+     "snippet_fallback_reason": "",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-ms",
+     "category": "multi-session",
+     "fact_selection": {
+      "input_tokens": 0,
+      "output_tokens": 0
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 100,
+      "output_tokens": 20
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 0,
+     "prefilter_top_score": 0.0,
+     "reported_cost_usd": 0.000144,
+     "retry_count_429": 0,
+     "selected_fact_ids": [],
+     "selector_missing": [],
+     "selector_premise": "unknown",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": false,
+     "snippet_fallback_reason": "",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-fb",
+     "category": "single-session-preference",
+     "fact_selection": {
+      "input_tokens": 0,
+      "output_tokens": 0
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 0,
+     "prefilter_top_score": 0.0,
+     "reported_cost_usd": 0.00013000000000000002,
+     "retry_count_429": 0,
+     "selected_fact_ids": [],
+     "selector_missing": [],
+     "selector_premise": "unknown",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": false,
+     "snippet_fallback_reason": "",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-ssu",
+     "category": "single-session-user",
+     "fact_selection": {
+      "input_tokens": 0,
+      "output_tokens": 0
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 0,
+     "prefilter_top_score": 0.0,
+     "reported_cost_usd": 0.00013000000000000002,
+     "retry_count_429": 0,
+     "selected_fact_ids": [],
+     "selector_missing": [],
+     "selector_premise": "unknown",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": false,
+     "snippet_fallback_reason": "",
+     "stored_facts": 1
+    },
+    {
+     "abstain_detector": "v1",
+     "abstain_markers_v2": [],
+     "answer_abstained": false,
+     "answer_abstained_v1": false,
+     "answer_abstained_v2": false,
+     "baseline": {
+      "abstain_markers_v2": [],
+      "answer": "GOLDFACT",
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true
+     },
+     "baseline_question_date_injected": true,
+     "case": "g-tr",
+     "category": "temporal-reasoning",
+     "fact_selection": {
+      "input_tokens": 0,
+      "output_tokens": 0
+     },
+     "fallback_retry_fired": false,
+     "ingestion": {
+      "input_tokens": 30,
+      "output_tokens": 6
+     },
+     "judging": {
+      "baseline": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      },
+      "retry": null,
+      "semantic": {
+       "input_tokens": 1,
+       "output_tokens": 1,
+       "rate_limit_retries": 0,
+       "reasoning_tokens": null
+      }
+     },
+     "lazy_ingested_sessions": [],
+     "preference_quota_fired": false,
+     "prefilter_fallback": false,
+     "prefilter_size": 0,
+     "prefilter_top_score": 0.0,
+     "reported_cost_usd": 0.00013000000000000002,
+     "retry_count_429": 0,
+     "selected_fact_ids": [],
+     "selector_missing": [],
+     "selector_premise": "unknown",
+     "semantic_context": {
+      "answer": "GOLDFACT",
+      "initial_answer": null,
+      "input_tokens": 10,
+      "output_tokens": 2,
+      "passed": true,
+      "retry_abstain_markers_v2": null,
+      "retry_answer": null,
+      "retry_context_rendered": null,
+      "retry_input_tokens": null,
+      "retry_output_tokens": null
+     },
+     "semantic_context_chars": null,
+     "semantic_context_hash": null,
+     "semantic_context_rendered": null,
+     "snippet_fallback_fired": false,
+     "snippet_fallback_reason": "",
+     "stored_facts": 1
+    }
+   ],
+   "summary": {
+    "answer_time_fact_selection_input_tokens": 0,
+    "answer_time_input_reduction_pct": 0.0,
+    "answer_time_total_reduction_pct": 0.0,
+    "baseline_accuracy": 1.0,
+    "baseline_input_tokens": 60,
+    "by_category": {
+     "abstention": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "knowledge-update": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "multi-session": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "single-session-preference": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "single-session-user": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     },
+     "temporal-reasoning": {
+      "baseline_accuracy": 1.0,
+      "cases": 1,
+      "semantic_accuracy": 1.0
+     }
+    },
+    "one_time_ingestion_input_tokens": 250,
+    "reported_cost_usd": 0.0007940000000000001,
+    "retry_count_429": 0,
+    "semantic_accuracy": 1.0,
+    "semantic_answer_input_tokens": 60
+   }
+  }
+ }
+}

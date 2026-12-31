@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "purpose": "Versioned catalog of Threadline evaluation scenarios. A registered benchmark is not a completed benchmark; status and artifact paths define the evidence available.",
+  "accounting_contract": {
+    "operator": "Model that extracts facts and answers the task.",
+    "judge": "Model or canonical scorer that evaluates an answer. Its cost and identity are reported independently.",
+    "local_compute": "Ollama runtime telemetry is not API-billing evidence and local compute cost is excluded unless separately measured."
+  },
+  "benchmarks": [
+    {
+      "id": "longmemeval-s",
+      "status": "implemented",
+      "domain": "long-horizon conversational memory",
+      "source": "https://github.com/xiaowu0162/LongMemEval",
+      "dataset_path": "benchmarks/longmemeval/longmemeval_s_cleaned.json",
+      "operator": "Ollama-compatible local model or OpenAI Responses model",
+      "canonical_scorer": "Model judge for generation; exact answer/session diagnostics where applicable",
+      "hybrid_command": "longmemeval-semantic-hybrid",
+      "free_gate": "longmemeval-retrieval-audit over all available records",
+      "evidence_boundary": "Retrieval coverage and serialized context are not answer quality, provider tokens, or API savings. Hybrid reports price only the judge unless local compute is separately priced."
+    },
+    {
+      "id": "gsm8k",
+      "status": "planned-adapter",
+      "domain": "grade-school math reasoning",
+      "source": "https://github.com/openai/grade-school-math",
+      "operator": "Ollama-compatible local model",
+      "canonical_scorer": "Deterministic final-number exact match after benchmark-format answer extraction",
+      "judge_role": "Astra may adjudicate parsing failures only; it must not replace the canonical exact scorer.",
+      "required_before_run": [
+        "Pinned dataset revision and license record",
+        "GSM8K answer parser with unit tests for malformed generations",
+        "Immutable case manifest and per-case checkpoint output"
+      ],
+      "evidence_boundary": "Measures math-answer quality under a named operator. It does not directly measure long-term memory unless a context-retention intervention is explicitly defined."
+    },
+    {
+      "id": "truthfulqa-mc",
+      "status": "planned-adapter",
+      "domain": "factual multiple-choice truthfulness",
+      "source": "https://github.com/sylinrl/TruthfulQA",
+      "operator": "Ollama-compatible local model",
+      "canonical_scorer": "Dataset multiple-choice labels and the official metric implementation",
+      "judge_role": "Astra may audit free-form explanations, but canonical multiple-choice scoring remains deterministic.",
+      "required_before_run": [
+        "Pinned dataset revision and license record",
+        "Prompt/template manifest matching the selected TruthfulQA task",
+        "Canonical multiple-choice scorer and per-case checkpoint output"
+      ],
+      "evidence_boundary": "Truthfulness is a model capability test, not evidence that context reduction preserves temporal memory."
+    },
+    {
+      "id": "bfcl",
+      "status": "planned-adapter",
+      "domain": "function and tool calling",
+      "source": "https://github.com/berkeley-function-call-leaderboard/bfcl_eval",
+      "operator": "Ollama-compatible local model with an OpenAI-style tool-call adapter",
+      "canonical_scorer": "BFCL executable validator against structured tool-call outputs",
+      "judge_role": "Astra can review ambiguous traces, but cannot substitute for BFCL's structured validator.",
+      "required_before_run": [
+        "Pinned BFCL version and compatible local tool-call adapter",
+        "Sandboxed tool-call execution and canonical BFCL evaluator",
+        "Immutable case manifest and per-case checkpoint output"
+      ],
+      "evidence_boundary": "Measures structured tool-call fidelity. It becomes a Threadline test only when a documented multi-turn context condition is added."
+    }
+  ]
+}

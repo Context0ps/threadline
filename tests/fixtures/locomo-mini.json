@@ -1,0 +1,64 @@
+[
+  {
+    "sample_id": "conv-mini-1",
+    "conversation": {
+      "speaker_a": "Ava",
+      "speaker_b": "Ben",
+      "session_1_date_time": "2:15 pm on 3 March, 2023",
+      "session_1": [
+        {"speaker": "Ava", "dia_id": "D1:1", "text": "Hey Ben! I finally adopted a dog last weekend, a beagle named Pepper."},
+        {"speaker": "Ben", "dia_id": "D1:2", "text": "That's great! I've been busy training for the Lisbon half marathon in June."},
+        {"speaker": "Ava", "dia_id": "D1:3", "text": "Here's Pepper at the park.", "img_url": ["https://example.invalid/pepper.jpg"], "blip_caption": "a photo of a small beagle sitting on grass", "query": "beagle puppy park"},
+        {"speaker": "Ben", "dia_id": "D1:4", "text": "So cute. Good luck with the training walks."}
+      ],
+      "session_2_date_time": "10:05 am on 17 April, 2023",
+      "session_2": [
+        {"speaker": "Ben", "dia_id": "D2:1", "text": "Big news: I switched jobs, I'm a nurse at Riverside Hospital now."},
+        {"speaker": "Ava", "dia_id": "D2:2", "text": "Congrats! Pepper and I started agility classes on Tuesdays."}
+      ],
+      "session_3_date_time": "7:40 pm on 2 July, 2023",
+      "session_3": [
+        {"speaker": "Ava", "dia_id": "D3:1", "text": "How did Lisbon go?"},
+        {"speaker": "Ben", "dia_id": "D3:2", "text": "I finished the half marathon in 1 hour 52 minutes!"},
+        {"speaker": "Ava", "dia_id": "D3:3", "text": "Amazing. Pepper turned one yesterday."}
+      ],
+      "session_4_date_time": "9:00 am on 1 August, 2023"
+    },
+    "qa": [
+      {"question": "What is the name of Ava's dog?", "answer": "Pepper", "evidence": ["D1:1"], "category": 4},
+      {"question": "What activities has Ava done with Pepper?", "answer": "park visits, agility classes", "evidence": ["D1:3", "D2:2"], "category": 1},
+      {"question": "When did Ava adopt Pepper?", "answer": "The weekend before 3 March 2023", "evidence": ["D1:1"], "category": 2},
+      {"question": "Would Ben likely enjoy a 10k race?", "answer": "Likely yes; he trained for and ran a half marathon", "evidence": ["D1:2", "D3:2"], "category": 3},
+      {"question": "How many minutes past one hour did Ben's half marathon take?", "answer": 52, "evidence": ["D3:2"], "category": 4},
+      {"question": "What breed is Ben's dog?", "adversarial_answer": "beagle", "evidence": ["D1:1"], "category": 5},
+      {"question": "Did Ava run the Lisbon half marathon?", "adversarial_answer": "Yes", "answer": "No", "evidence": ["D2:2; D3:2"], "category": 5}
+    ],
+    "event_summary": {"events_session_1": {"Ava": ["Adopts a beagle named Pepper."], "Ben": [], "date": "3 March, 2023"}},
+    "observation": {"session_1_observation": {"Ava": [["Ava adopted a beagle named Pepper.", "D1:1"]], "Ben": []}},
+    "session_summary": {"session_1_summary": "Ava tells Ben about adopting Pepper; Ben is training for a half marathon."}
+  },
+  {
+    "sample_id": "conv-mini-2",
+    "conversation": {
+      "speaker_a": "Cleo",
+      "speaker_b": "Dev",
+      "session_1_date_time": "8:30 am on 5 January, 2024",
+      "session_1": [
+        {"speaker": "Cleo", "dia_id": "D1:1", "text": "I start my pottery course next Monday."},
+        {"speaker": "Dev", "dia_id": "D1:2", "text": "Nice, I just moved to Porto for work."}
+      ],
+      "session_2_date_time": "6:00 pm on 20 February, 2024",
+      "session_2": [
+        {"speaker": "Dev", "dia_id": "D2:1", "text": "Porto is rainy but I love the food."},
+        {"speaker": "Cleo", "dia_id": "D2:2", "text": "I made my first bowl in pottery class!"}
+      ]
+    },
+    "qa": [
+      {"question": "Which city did Dev move to?", "answer": "Porto", "evidence": ["D1:2"], "category": 4},
+      {"question": "When did Cleo start her pottery course?", "answer": "The Monday after 5 January 2024", "evidence": ["D1:1"], "category": 2}
+    ],
+    "event_summary": {},
+    "observation": {},
+    "session_summary": {}
+  }
+]

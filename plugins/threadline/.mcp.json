@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "threadline": {
+      "command": "threadline-mcp",
+      "args": []
+    }
+  }
+}

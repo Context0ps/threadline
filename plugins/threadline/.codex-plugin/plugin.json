@@ -1,0 +1,19 @@
+{
+  "name": "threadline",
+  "version": "0.1.0",
+  "description": "Measured, budgeted context management for agent workflows.",
+  "author": {
+    "name": "Threadline Contributors"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Threadline",
+    "shortDescription": "Measure and control agent context.",
+    "longDescription": "Create durable context sessions, enforce a bounded state policy, and inspect state history.",
+    "developerName": "Threadline Contributors",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Create a Threadline session for this task, retrieve a bounded context frame, and show me its version."
+  },
+  "mcpServers": "./.mcp.json"
+}

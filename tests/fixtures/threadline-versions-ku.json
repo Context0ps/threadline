@@ -1,0 +1,21 @@
+{
+  "dad": [
+    {"id": 1, "subject": "user", "predicate": "wake_up_time", "value": "around 8:30 am on Saturdays", "source": "session:s1:chunk:0", "source_role": "user", "value_kind": "user_state", "observed_at": 1},
+    {"id": 2, "subject": "user", "predicate": "preference", "value": "likes to wake up at 7:30 am on Saturdays", "source": "session:s2:chunk:0", "source_role": "user", "value_kind": "user_state", "observed_at": 2},
+    {"id": 3, "subject": "user", "predicate": "goal", "value": "wake up at 8:00 am on weekends", "source": "session:s0:chunk:0", "source_role": "user", "value_kind": "user_state", "observed_at": 0},
+    {"id": 4, "subject": "assistant", "predicate": "recommendation", "value": "aim for 7:45 this Saturday", "source": "session:s3:chunk:0", "source_role": "assistant", "value_kind": "assistant_info", "observed_at": 3}
+  ],
+  "affe": [
+    {"id": 11, "subject": "user", "predicate": "bird_species_count", "value": "27 species in local park", "entity": "local park", "source": "session:a1:chunk:0", "source_role": "user", "value_kind": "user_state", "observed_at": 1},
+    {"id": 12, "subject": "user", "predicate": "species_count", "value": "total 32", "source": "session:a2:chunk:0", "source_role": "user", "value_kind": "user_state", "observed_at": 2},
+    {"id": 13, "subject": "user", "predicate": "event", "value": "saw a Northern Flicker in local park", "entity": "local park", "source": "session:a2:chunk:0", "source_role": "user", "value_kind": "event", "observed_at": 2}
+  ],
+  "negative": [
+    {"id": 21, "subject": "user", "predicate": "spent", "value": "$30 on shoes", "entity": "shoes", "source": "session:n1:chunk:0", "source_role": "user", "observed_at": 1},
+    {"id": 22, "subject": "user", "predicate": "spent", "value": "$50 on groceries", "entity": "groceries", "source": "session:n2:chunk:0", "source_role": "user", "observed_at": 2},
+    {"id": 23, "subject": "user", "predicate": "duration", "value": "30 minutes walk", "source": "session:n3:chunk:0", "source_role": "user", "observed_at": 1},
+    {"id": 24, "subject": "user", "predicate": "duration", "value": "45 minutes walk", "source": "session:n4:chunk:0", "source_role": "user", "observed_at": 2},
+    {"id": 25, "subject": "user", "predicate": "wake_up_time", "value": "around 8:30 am on Saturdays", "source": "session:n5:chunk:0", "source_role": "user", "observed_at": 1},
+    {"id": 26, "subject": "user", "predicate": "preference", "value": "likes to wake up at 7:30 am on Saturdays", "source": "session:n5:chunk:1", "source_role": "user", "observed_at": 2}
+  ]
+}
