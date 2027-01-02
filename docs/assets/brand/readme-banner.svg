@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1000" width="2560" height="1000" fill="none">
+  <defs>
+    
+    <linearGradient id="rb_bgGrad" x1="20" y1="16" x2="220" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#112235"/>
+      <stop offset="50%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="rb_topGlow" cx="40" cy="36" r="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5c0" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00e5c0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rb_borderGrad" x1="12" y1="12" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5c0" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#00e5c0" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00e5c0" stop-opacity="0.44"/>
+    </linearGradient>
+    <linearGradient id="rb_tGrad" x1="64" y1="168" x2="176" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5c0"/>
+      <stop offset="52%" stop-color="#14d8d4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="rb_nodeGlow" x="85" y="125" width="70" height="70" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#00e5c0" stroke-opacity="0.048" stroke-width="1.2"/>
+    </pattern>
+    <radialGradient id="glowTL" cx="300" cy="140" r="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5c0" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#00e5c0" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#00e5c0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBR" cx="2260" cy="880" r="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5c0" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#0891b2" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#00e5c0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="1420" y1="78" x2="2456" y2="624" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1a24"/>
+      <stop offset="100%" stop-color="#0b1322"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="1470" y1="0" x2="2380" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5c0"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background + Grid + Ambient Glows -->
+  <rect width="2560" height="1000" fill="#060b12"/>
+  <rect width="2560" height="1000" fill="url(#glowTL)"/>
+  <rect width="2560" height="1000" fill="url(#glowBR)"/>
+  <rect width="2560" height="1000" fill="url(#grid)"/>
+
+  <!-- LEFT COLUMN: Brand + Headline + Subline + Chips -->
+  
+  <g transform="translate(104,78) scale(0.40000)">
+    <rect x="6" y="6" width="228" height="228" rx="54" fill="url(#rb_bgGrad)"/>
+    <rect x="6" y="6" width="228" height="228" rx="54" fill="url(#rb_topGlow)"/>
+    <rect x="6" y="6" width="228" height="228" rx="54" stroke="url(#rb_borderGrad)" stroke-width="2.4"/>
+    <rect x="17" y="17" width="206" height="206" rx="44" stroke="#00e5c0" stroke-opacity="0.16" stroke-width="1.3"/>
+    <line x1="87" y1="80" x2="153" y2="80" stroke="url(#rb_tGrad)" stroke-width="10"/>
+    <line x1="120" y1="80" x2="120" y2="148" stroke="url(#rb_tGrad)" stroke-width="10"/>
+    <circle cx="76" cy="80" r="10.5" stroke="url(#rb_tGrad)" stroke-width="5.5"/>
+    <circle cx="164" cy="80" r="10.5" stroke="url(#rb_tGrad)" stroke-width="5.5"/>
+    <path d="M 120 118 C 134 118 141 131 154.5 136.5" stroke="#5b697d" stroke-width="4.5" stroke-dasharray="6.5 5.5" stroke-linecap="round"/>
+    <circle cx="164" cy="140" r="9.5" stroke="#64748b" stroke-width="4.5"/>
+    <circle cx="120" cy="160" r="10" stroke="#00e5c0" stroke-width="7" filter="url(#rb_nodeGlow)"/>
+  </g>
+  <text x="224" y="145" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="56" font-weight="700" fill="#f8fafc" letter-spacing="-0.025em">Threadline</text>
+
+  <text x="104" y="304" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="108" font-weight="800" fill="#f8fafc" letter-spacing="-0.03em">Stop paying the</text>
+  <text x="104" y="416" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="108" font-weight="800" fill="#00e5c0" letter-spacing="-0.03em">token tax.</text>
+
+  <text x="104" y="496" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="500" fill="#cbd5e1" letter-spacing="-0.01em">Local, versioned memory for AI agents</text>
+
+  <!-- Chips -->
+  
+    <rect x="104" y="548" width="158" height="62" rx="31" fill="#091a22" stroke="#00e5c0" stroke-opacity="0.34" stroke-width="1.8"/>
+    <text x="183.0" y="589" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="29" font-weight="500" fill="#00e5c0">Python</text>
+    <rect x="280" y="548" width="112" height="62" rx="31" fill="#091a22" stroke="#00e5c0" stroke-opacity="0.34" stroke-width="1.8"/>
+    <text x="336.0" y="589" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="29" font-weight="500" fill="#00e5c0">CLI</text>
+    <rect x="410" y="548" width="116" height="62" rx="31" fill="#091a22" stroke="#00e5c0" stroke-opacity="0.34" stroke-width="1.8"/>
+    <text x="468.0" y="589" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="29" font-weight="500" fill="#00e5c0">MCP</text>
+    <rect x="544" y="548" width="224" height="62" rx="31" fill="#091a22" stroke="#00e5c0" stroke-opacity="0.34" stroke-width="1.8"/>
+    <text x="656.0" y="589" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="29" font-weight="500" fill="#00e5c0">Apache-2.0</text>
+
+  <!-- RIGHT COLUMN: Results Card -->
+  <rect x="1420" y="78" width="1036" height="546" rx="28" fill="url(#cardBg)" stroke="#00e5c0" stroke-opacity="0.30" stroke-width="2"/>
+
+  <!-- Card Header -->
+  <text x="1468" y="138" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="600" fill="#00e5c0" letter-spacing="0.08em">BENCHMARK</text>
+  <rect x="1852" y="102" width="556" height="50" rx="25" fill="#0b1d28" stroke="#00e5c0" stroke-opacity="0.26" stroke-width="1.5"/>
+  <text x="2130" y="136" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#94a3b8">LongMemEval-S · 70-Q holdout</text>
+
+  <!-- Hero Metric Highlight Box -->
+  <rect x="1468" y="176" width="940" height="196" rx="20" fill="#071b20" stroke="#00e5c0" stroke-opacity="0.28" stroke-width="1.8"/>
+  <text x="1508" y="294" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="112" font-weight="700" fill="#00e5c0" letter-spacing="-0.03em">-97.15%</text>
+  <text x="1512" y="346" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="600" fill="#f1f5f9">answer-model input tokens</text>
+
+  <!-- Score Comparison Bars -->
+  <!-- Full history: 61 / 70 -->
+  <text x="1472" y="432" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="32" font-weight="500" fill="#cbd5e1">Full history</text>
+  <text x="2404" y="432" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" font-weight="700" fill="#f8fafc">61 / 70</text>
+  <rect x="1472" y="452" width="932" height="20" rx="10" fill="#182336"/>
+  <rect x="1472" y="452" width="812" height="20" rx="10" fill="#64748b"/>
+
+  <!-- Threadline: 60 / 70 -->
+  <text x="1472" y="534" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="32" font-weight="700" fill="#00e5c0">Threadline</text>
+  <text x="2404" y="534" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" font-weight="700" fill="#00e5c0">60 / 70</text>
+  <rect x="1472" y="554" width="932" height="20" rx="10" fill="#182336"/>
+  <rect x="1472" y="554" width="799" height="20" rx="10" fill="url(#barGrad)"/>
+
+  <!-- BOTTOM STRIP: 4-Step How It Works -->
+  <line x1="104" y1="670" x2="2456" y2="670" stroke="#1e293b" stroke-width="2"/>
+  <text x="104" y="714" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="600" fill="#00e5c0" letter-spacing="0.08em">HOW IT WORKS</text>
+  
+    <rect x="104" y="738" width="546" height="186" rx="22" fill="#0c1424" stroke="#26344b" stroke-opacity="0.75" stroke-width="2"/>
+    <rect x="132" y="766" width="56" height="44" rx="12" fill="#0a2a2d" stroke="#00e5c0" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text x="160" y="797" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#00e5c0">01</text>
+    <text x="200" y="799" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="700" fill="#f8fafc" letter-spacing="-0.015em">Extract typed facts</text>
+    <text x="132" y="870" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="400" fill="#94a3b8">Pull structured records from chat</text>
+    <path d="M 666.0 831.0 L 690.0 831.0 M 681.0 822.0 L 690.0 831.0 L 681.0 840.0" stroke="#00e5c0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+    <rect x="706" y="738" width="546" height="186" rx="22" fill="#071c20" stroke="#00e5c0" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="734" y="766" width="56" height="44" rx="12" fill="#00e5c0" stroke="none" stroke-opacity="0" stroke-width="1.5"/>
+    <text x="762" y="797" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#061118">02</text>
+    <text x="802" y="799" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="700" fill="#f8fafc" letter-spacing="-0.015em">Track versions</text>
+    <text x="734" y="870" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="400" fill="#94a3b8">Mark new active; link superseded</text>
+    <path d="M 1268.0 831.0 L 1292.0 831.0 M 1283.0 822.0 L 1292.0 831.0 L 1283.0 840.0" stroke="#00e5c0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+    <rect x="1308" y="738" width="546" height="186" rx="22" fill="#0c1424" stroke="#26344b" stroke-opacity="0.75" stroke-width="2"/>
+    <rect x="1336" y="766" width="56" height="44" rx="12" fill="#0a2a2d" stroke="#00e5c0" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text x="1364" y="797" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#00e5c0">03</text>
+    <text x="1404" y="799" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="700" fill="#f8fafc" letter-spacing="-0.015em">Select only what's needed</text>
+    <text x="1336" y="870" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="400" fill="#94a3b8">Pick facts relevant to the query</text>
+    <path d="M 1870.0 831.0 L 1894.0 831.0 M 1885.0 822.0 L 1894.0 831.0 L 1885.0 840.0" stroke="#00e5c0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+    <rect x="1910" y="738" width="546" height="186" rx="22" fill="#0c1424" stroke="#26344b" stroke-opacity="0.75" stroke-width="2"/>
+    <rect x="1938" y="766" width="56" height="44" rx="12" fill="#0a2a2d" stroke="#00e5c0" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text x="1966" y="797" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#00e5c0">04</text>
+    <text x="2006" y="799" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="700" fill="#f8fafc" letter-spacing="-0.015em">Answer</text>
+    <text x="1938" y="870" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="400" fill="#94a3b8">Send a compact prompt to the model</text>
+</svg>

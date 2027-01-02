@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="20" y1="16" x2="220" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#112235"/>
+      <stop offset="50%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="40" cy="36" r="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5c0" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#00e5c0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bottomGlow" cx="200" cy="204" r="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5c0" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#00e5c0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="12" y1="12" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5c0" stop-opacity="0.50"/>
+      <stop offset="50%" stop-color="#00e5c0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00e5c0" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="tGrad" x1="64" y1="168" x2="176" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5c0"/>
+      <stop offset="52%" stop-color="#14d8d4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="nodeGlow" x="85" y="125" width="70" height="70" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Rounded-square dark background with subtle ambient glow -->
+  <rect x="6" y="6" width="228" height="228" rx="54" fill="url(#bgGrad)"/>
+  <rect x="6" y="6" width="228" height="228" rx="54" fill="url(#topGlow)"/>
+  <rect x="6" y="6" width="228" height="228" rx="54" fill="url(#bottomGlow)"/>
+
+  <!-- Subtle outer and inner teal borders matching slide 10 -->
+  <rect x="6" y="6" width="228" height="228" rx="54" stroke="url(#borderGrad)" stroke-width="2.2"/>
+  <rect x="17" y="17" width="206" height="206" rx="44" stroke="#00e5c0" stroke-opacity="0.15" stroke-width="1.2"/>
+
+  <!-- T-node mark -->
+  <line x1="87" y1="80" x2="153" y2="80" stroke="url(#tGrad)" stroke-width="10"/>
+  <line x1="120" y1="80" x2="120" y2="148" stroke="url(#tGrad)" stroke-width="10"/>
+
+  <!-- Top-left and top-right hollow nodes -->
+  <circle cx="76" cy="80" r="10.5" stroke="url(#tGrad)" stroke-width="5.5"/>
+  <circle cx="164" cy="80" r="10.5" stroke="url(#tGrad)" stroke-width="5.5"/>
+
+  <!-- Superseded dashed branch & muted node -->
+  <path d="M 120 118 C 134 118 141 131 154.5 136.5" stroke="#5b697d" stroke-width="4.5" stroke-dasharray="6.5 5.5" stroke-linecap="round"/>
+  <circle cx="164" cy="140" r="9.5" stroke="#64748b" stroke-width="4.5"/>
+
+  <!-- Active glowing bottom node -->
+  <circle cx="120" cy="160" r="10" stroke="#00e5c0" stroke-width="7" filter="url(#nodeGlow)"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 54 136 132" width="512" height="497" fill="none">
+  <defs>
+    <linearGradient id="tGradLight" x1="64" y1="168" x2="176" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#009e84"/>
+      <stop offset="52%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <filter id="nodeGlowLight" x="90" y="130" width="60" height="60" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="0" stdDeviation="3.5" flood-color="#00b894" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <line x1="87" y1="80" x2="153" y2="80" stroke="url(#tGradLight)" stroke-width="10"/>
+  <line x1="120" y1="80" x2="120" y2="148" stroke="url(#tGradLight)" stroke-width="10"/>
+  <circle cx="76" cy="80" r="10.5" stroke="url(#tGradLight)" stroke-width="5.5"/>
+  <circle cx="164" cy="80" r="10.5" stroke="url(#tGradLight)" stroke-width="5.5"/>
+  <path d="M 120 118 C 134 118 141 131 154.5 136.5" stroke="#64748b" stroke-width="4.5" stroke-dasharray="6.5 5.5" stroke-linecap="round"/>
+  <circle cx="164" cy="140" r="9.5" stroke="#475569" stroke-width="4.5"/>
+  <circle cx="120" cy="160" r="10" stroke="#009e84" stroke-width="7" filter="url(#nodeGlowLight)"/>
+</svg>

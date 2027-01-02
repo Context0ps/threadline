@@ -1,6 +1,10 @@
-# Threadline
+<p align="center">
+  <a href="https://context0ps.github.io/threadline-site/">
+    <img src="docs/assets/brand/readme-banner.png" alt="Threadline: stop paying the token tax. Local, versioned memory for AI agents" width="100%">
+  </a>
+</p>
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[English](README.md) | [简体中文](README.zh-CN.md) | [Website](https://context0ps.github.io/threadline-site/)
 
 [![CI](https://github.com/Context0ps/threadline/actions/workflows/ci.yml/badge.svg)](https://github.com/Context0ps/threadline/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)

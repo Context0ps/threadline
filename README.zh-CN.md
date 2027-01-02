@@ -1,6 +1,10 @@
-# Threadline
+<p align="center">
+  <a href="https://context0ps.github.io/threadline-site/">
+    <img src="docs/assets/brand/readme-banner.png" alt="Threadline：告别 token 税。面向 AI 智能体的本地、可版本化记忆" width="100%">
+  </a>
+</p>
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[English](README.md) | [简体中文](README.zh-CN.md) | [Website](https://context0ps.github.io/threadline-site/)
 
 > 欢迎母语为中文的贡献者改进这份译文。发现问题请开 issue 或 PR，说明对应的英文段落即可。命令、参数、数字和 `prompt_hash` 请保持与英文版一致。
 
